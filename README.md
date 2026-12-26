@@ -14,6 +14,8 @@ Scrolling moves the sun over a solar farm. The sun follows its real path over Ko
 
 The builder writes `index.html`, `app.js`, `app_bg.wasm`, `robots.txt` and `sitemap.xml` to this folder, which GitHub Pages serves. Change the sources, not those files.
 
+The font, `mona-sans.woff2`, is [Mona Sans](https://github.com/github/mona-sans) by GitHub, under the SIL Open Font License 1.1.
+
 ## Build
 
 Needs Rust with the `wasm32-unknown-unknown` target.

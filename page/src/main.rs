@@ -132,9 +132,7 @@ fn page() -> String {
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{SITE}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23122450'/%3E%3Ccircle cx='32' cy='38' r='15' fill='%23ffb45e'/%3E%3Cpath d='M0 40h64v10a14 14 0 0 1-14 14H14A14 14 0 0 1 0 50z' fill='%230a1533'/%3E%3Cpath d='M10 47h44M4 55h56' stroke='%23ffb45e' stroke-width='2.5'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&amp;display=swap">
+<link rel="preload" href="mona-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="app_bg.wasm" as="fetch" type="application/wasm" crossorigin>
 <style>
 {style}</style>
@@ -152,7 +150,7 @@ fn page() -> String {
 <nav class="arc" aria-label="Through the day">
 <div class="sky"><svg viewBox="0 0 240 80" fill="none" aria-hidden="true"><path d="M0 56H240" stroke="#fff" stroke-opacity=".4"/><path id="arc-path" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/><g id="arc-sun"><circle r="13" fill="var(--sun)" opacity=".28"/><circle r="6.5" fill="var(--sun)"/></g></svg>
 <a href="#top"><span>Start</span></a><a href="#about"><span>About</span></a><a href="#experience"><span>Experience</span></a><a href="#projects"><span>Projects</span></a><a href="#skills"><span>Skills</span></a><a href="#certifications"><span>Certifications</span></a><a href="#activities"><span>Activities</span></a><a href="#contact"><span>Contact</span></a></div>
-<p aria-hidden="true"><span id="arc-name">Start</span><span><span id="arc-time"></span>, <span id="arc-light"></span></span></p>
+<p aria-hidden="true"><span id="arc-name">Start</span><span><span id="arc-time"></span><span class="light">, <span id="arc-light"></span></span></span></p>
 </nav>
 
 <main>

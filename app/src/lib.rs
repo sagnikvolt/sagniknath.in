@@ -215,6 +215,8 @@ impl Page {
         let (x, y) = self.arc(hour);
         one::<Element>("#arc-sun").set_attribute("transform", &format!("translate({x:.1} {y:.1})")).unwrap();
         let light = sun::global(sun);
+        // out of the way while there is text to read
+        one::<Element>(".arc").class_list().toggle_with_force("small", self.now[3].at > 0.5).unwrap();
         set_text("#arc-time", &clock(hour));
         set_text("#arc-light", &if light > 0.0 { format!("{light:.0} W/m²") } else if hour < 12.0 { "before sunrise".into() } else { "after sunset".into() });
         if current != self.current {
