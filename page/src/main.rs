@@ -2,6 +2,7 @@
 //! folder, where GitHub Pages serves them. `cargo run -- serve` also shows it on this computer.
 //!
 //! The email address on the page comes from the environment variable CONTACT_EMAIL.
+use std::hash::{DefaultHasher, Hash, Hasher};
 use std::{env, error::Error, fs, io::{BufRead, BufReader, Write}, net::TcpListener, path::Path, process::Command};
 
 const SITE: &str = "https://sagniknath.in/";
@@ -273,7 +274,13 @@ fn build(root: &Path) -> Result<(), Box<dyn Error>> {
         .remove_name_section(true)
         .remove_producers_section(true)
         .generate(root)?;
-    fs::write(root.join("index.html"), page())?;
+    // a stamp of the two files, so that a browser never runs an old copy of one with a new page
+    let mut hash = DefaultHasher::new();
+    for name in ["app.js", "app_bg.wasm"] {
+        fs::read(root.join(name))?.hash(&mut hash);
+    }
+    let stamp = format!("{:x}", hash.finish());
+    fs::write(root.join("index.html"), page().replace("app.js\"", &format!("app.js?{stamp}\"")).replace("app_bg.wasm\"", &format!("app_bg.wasm?{stamp}\"")))?;
     fs::write(root.join("robots.txt"), format!("User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n"))?;
     fs::write(root.join("sitemap.xml"), format!(
         "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>{SITE}</loc><lastmod>{UPDATED}</lastmod></url>\n</urlset>\n"
