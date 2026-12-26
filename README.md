@@ -4,12 +4,12 @@ Personal portfolio of Sagnik Kumar Nath: Electrical Engineer (B.Tech 2027), powe
 
 Live at **https://sagniknath.in**, hosted on GitHub Pages.
 
-Scrolling moves the sun over a solar farm. The sun follows its real path over Kolkata for today's date, and the panels track it. Everything is written in Rust: the scene and the demos run in the browser as WebAssembly, and the page itself is written by a Rust program.
+Scrolling moves the sun over a solar farm. The sun follows its real path over Kolkata for today's date, and the panels track it. Everything is written in Rust: the scene and the rooftop figure run in the browser as WebAssembly, and the page itself is written by a Rust program.
 
 ## Folders
 
-- `sun`: solar position, panel tracking, the battery and cruise-control models, and their tests
-- `app`: the part that runs in the browser (WebGL 2 scene, scrolling, demos)
+- `sun`: solar position, panel tracking and output, and their tests
+- `app`: the part that runs in the browser (WebGL 2 scene, scrolling, the rooftop figure)
 - `page`: the text, the styles and the builder
 
 The builder writes `index.html`, `app.js`, `app_bg.wasm`, `robots.txt` and `sitemap.xml` to this folder, which GitHub Pages serves. Change the sources, not those files.

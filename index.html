@@ -110,6 +110,7 @@ section{padding:clamp(110px,19vh,200px) 0}
 .first{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 .shot{display:block;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 40px 120px -30px rgba(0,4,20,.8)}
 .shot img{display:block;width:100%;height:auto;transition:transform 1.4s var(--ease)}
+.shot img[src="ev.webp"]{object-position:50% 50%}
 .shot:hover img{transform:scale(1.025)}
 .fig{background:rgba(7,13,34,.62);border-radius:22px;padding:clamp(18px,2.2vw,30px)}
 .nums{display:flex;flex-wrap:wrap;gap:8px 34px;font-variant-numeric:tabular-nums;margin-bottom:12px}
@@ -120,19 +121,11 @@ section{padding:clamp(110px,19vh,200px) 0}
 .fig figcaption{font-size:.875rem;line-height:1.5;color:var(--soft);margin-top:14px}
 .drag{position:relative}
 #rooftop{height:clamp(250px,25vw,350px)}
-#road{height:clamp(330px,29vw,400px)}
 input[type=range]{-webkit-appearance:none;appearance:none;background:none;cursor:grab;touch-action:pan-y}
 input[type=range]:active{cursor:grabbing}
 .drag input{position:absolute;inset:0;width:100%;height:100%;border-radius:10px}
 .drag input::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:350px;background:none}
 .drag input::-moz-range-thumb{width:32px;height:350px;background:none;border:0}
-.drive{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:18px}
-.drive label{flex:1 1 220px;font-size:.9375rem;font-weight:500}
-.drive input{display:block;width:100%;height:36px}
-.drive input::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:rgba(255,255,255,.35)}
-.drive input::-moz-range-track{height:4px;border-radius:2px;background:rgba(255,255,255,.35)}
-.drive input::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-10px;border-radius:50%;background:#fff}
-.drive input::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:50%;background:#fff}
 .others{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(36px,5vw,88px)}
 .others h3{margin-bottom:10px}
 
@@ -259,19 +252,19 @@ footer{display:flex;flex-wrap:wrap;gap:8px 30px;font-size:.9375rem;color:var(--s
 </figure>
 </article>
 
-<article class="work">
+<article class="work first">
+<a class="shot rise" href="https://ev.sagniknath.in/" target="_blank" rel="noopener"><img src="ev.webp" width="1008" height="567" loading="lazy" alt="The EV research demo: a teal electric car on a dark road"></a>
 <div class="rise">
 <p class="kind">Control systems research, paper in preparation</p>
 <h3>Battery-constrained MPC for adaptive cruise control in EVs</h3>
 <p>Model Predictive Control with battery-degradation constraints and Kalman-filter state estimation in MATLAB, with a web-based simulation platform.</p>
+<ul>
+<li>Tested on real recorded traffic (OpenACC) with a BMW i3 battery model.</li>
+<li>1.89% less energy than the recorded cars at a similar gap: the median of 79 test drives.</li>
+<li>Run it in your browser on recorded traffic or your own speed trace. Code and data are open.</li>
+</ul>
 <div class="acts"><a class="btn" href="https://ev.sagniknath.in/" target="_blank" rel="noopener">Try the research demo</a><a href="https://github.com/sagnikvolt/ev-mpc-acc" target="_blank" rel="noopener">Code and data</a></div>
 </div>
-<figure class="fig rise">
-<dl class="nums"><div><dt>Lead car</dt><dd id="road-lead">–</dd></div><div><dt>This car</dt><dd id="road-own">–</dd></div><div><dt>Gap</dt><dd id="road-gap">–</dd></div><div><dt>Battery</dt><dd id="road-power">–</dd></div></dl>
-<canvas id="road" role="img" aria-label="An electric car following another car, with charts of their speeds and of the battery power"></canvas>
-<div class="drive"><label for="lead">Speed of the lead car<input id="lead" type="range" min="0" max="100" step="1" value="70"></label><button class="btn" id="brake" type="button">Brake hard</button></div>
-<figcaption>A small controller written for this page to show the idea. It is not the research model.</figcaption>
-</figure>
 </article>
 
 <div class="more"><article class="job rise"><h3>5 MWp solar power plant</h3><div><p>A student design study for Kolkata’s climate: 8,840 modules, string and row design, a PVsyst simulation with an independent cross-check, electrical design, drawings and a cost estimate. About 6,900 MWh a year at the 33 kV point.</p><div class="acts"><a href="https://github.com/sagnikvolt/solar-pv-plant-5mwp-wb" target="_blank" rel="noopener" aria-label="See the study: 5 MWp solar power plant">See the study</a></div></div></article><article class="job rise"><h3>307 kWp rooftop plant and RESCO model</h3><div><p>A design study on an assumed warehouse roof in Hooghly: layout, single-line diagram, PVsyst yield, West Bengal grid connection and a 25-year financial model with its own calculator.</p><div class="acts"><a href="https://rooftop.sagniknath.in" target="_blank" rel="noopener" aria-label="Open the report: 307 kWp rooftop plant and RESCO model">Open the report</a><a href="https://github.com/sagnikvolt/rooftop-ci-solar-resco" target="_blank" rel="noopener" aria-label="Code: 307 kWp rooftop plant and RESCO model">Code</a></div></div></article><article class="job rise"><h3>Physics-guided random forest for rooftop PV</h3><div><p>Paper with six co-authors, accepted at IEMRE 2027 and to appear in Springer LNEE. It estimates hourly PV output under monsoon conditions from open satellite data, by learning the performance factor that is usually held constant.</p><div class="acts"><a href="https://github.com/sagnikvolt/physics-guided-rf-rooftop-pv" target="_blank" rel="noopener" aria-label="Code and data: Physics-guided random forest for rooftop PV">Code and data</a></div></div></article><article class="job rise"><h3>SAGE, animated wallpapers for Windows</h3><div><p>Scenes drawn live by small GPU shaders behind the desktop icons, light on memory. Written in Rust and HLSL, free and open source.</p><div class="acts"><a href="https://sage.sagniknath.in" target="_blank" rel="noopener" aria-label="Get SAGE: SAGE, animated wallpapers for Windows">Get SAGE</a><a href="https://github.com/sagnikvolt/SAGE" target="_blank" rel="noopener" aria-label="Code: SAGE, animated wallpapers for Windows">Code</a></div></div></article></div>

@@ -394,9 +394,6 @@ function __wbg_get_imports() {
             const ret = arg0.requestAnimationFrame(arg1);
             return ret;
         }, arguments); },
-        __wbg_roundRect_89802841d73deddd: function() { return handleError(function (arg0, arg1, arg2, arg3, arg4, arg5) {
-            arg0.roundRect(arg1, arg2, arg3, arg4, arg5);
-        }, arguments); },
         __wbg_scrollHeight_2ac1b0b390873c00: function(arg0) {
             const ret = arg0.scrollHeight;
             return ret;

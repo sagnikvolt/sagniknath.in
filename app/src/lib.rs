@@ -2,7 +2,7 @@
 mod demos;
 mod scene;
 
-use demos::{clock, Road, Rooftop};
+use demos::{clock, Rooftop};
 use scene::{Frame, Scene};
 use std::{cell::RefCell, rc::Rc};
 use wasm_bindgen::{prelude::*, JsCast};
@@ -79,7 +79,6 @@ struct Page {
     pointer: ([f64; 2], [Glide; 2]),
     still: bool,
     rooftop: Rooftop,
-    road: Road,
     last: f64,
     began: f64,
     height: f64,
@@ -186,9 +185,6 @@ impl Page {
         }
         if demos::seen("#rooftop", self.height) {
             self.rooftop.frame(if self.still { 9.0 } else { dt }, ratio, &self.accent);
-        }
-        if demos::seen("#road", self.height) {
-            self.road.frame(dt, ratio, &self.accent);
         }
         self.last = ms;
     }
@@ -321,7 +317,6 @@ fn start() {
         pointer: ([0.0; 2], [Glide { at: 0.0, speed: 0.0 }; 2]),
         still,
         rooftop: Rooftop::new(day),
-        road: Road::new(!still),
         last: now,
         began: now,
         height: 1.0,
@@ -370,10 +365,6 @@ fn start() {
     });
     let p = page.clone();
     on(&window(), "resize", move |_: web_sys::Event| p.borrow_mut().measured = (0, 0));
-    let p = page.clone();
-    on(&one::<HtmlElement>("#brake"), "click", move |_: web_sys::Event| p.borrow_mut().road.brake());
-    let p = page.clone();
-    on(&one::<HtmlElement>("#lead"), "input", move |_: web_sys::Event| p.borrow_mut().road.running = true);
 
     let again: Rc<RefCell<Option<Closure<dyn FnMut(f64)>>>> = Rc::default();
     let next = again.clone();

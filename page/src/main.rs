@@ -206,19 +206,19 @@ fn page() -> String {
 </figure>
 </article>
 
-<article class="work">
+<article class="work first">
+<a class="shot rise" href="https://ev.sagniknath.in/" target="_blank" rel="noopener"><img src="ev.webp" width="1008" height="567" loading="lazy" alt="The EV research demo: a teal electric car on a dark road"></a>
 <div class="rise">
 <p class="kind">Control systems research, paper in preparation</p>
 <h3>Battery-constrained MPC for adaptive cruise control in EVs</h3>
 <p>Model Predictive Control with battery-degradation constraints and Kalman-filter state estimation in MATLAB, with a web-based simulation platform.</p>
+<ul>
+<li>Tested on real recorded traffic (OpenACC) with a BMW i3 battery model.</li>
+<li>1.89% less energy than the recorded cars at a similar gap: the median of 79 test drives.</li>
+<li>Run it in your browser on recorded traffic or your own speed trace. Code and data are open.</li>
+</ul>
 <div class="acts"><a class="btn" href="https://ev.sagniknath.in/" target="_blank" rel="noopener">Try the research demo</a><a href="https://github.com/sagnikvolt/ev-mpc-acc" target="_blank" rel="noopener">Code and data</a></div>
 </div>
-<figure class="fig rise">
-<dl class="nums"><div><dt>Lead car</dt><dd id="road-lead">–</dd></div><div><dt>This car</dt><dd id="road-own">–</dd></div><div><dt>Gap</dt><dd id="road-gap">–</dd></div><div><dt>Battery</dt><dd id="road-power">–</dd></div></dl>
-<canvas id="road" role="img" aria-label="An electric car following another car, with charts of their speeds and of the battery power"></canvas>
-<div class="drive"><label for="lead">Speed of the lead car<input id="lead" type="range" min="0" max="100" step="1" value="70"></label><button class="btn" id="brake" type="button">Brake hard</button></div>
-<figcaption>A small controller written for this page to show the idea. It is not the research model.</figcaption>
-</figure>
 </article>
 
 <div class="more">{more}</div>
