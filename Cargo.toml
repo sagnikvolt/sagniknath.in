@@ -1,0 +1,17 @@
+[workspace]
+members = ["page", "app", "sun"]
+default-members = ["page"]
+resolver = "2"
+
+# the page builder: quick to compile, light on memory
+[profile.dev]
+debug = false
+incremental = false
+
+# the browser part: small and quick to load
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "debuginfo"

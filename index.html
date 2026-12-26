@@ -2,383 +2,308 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sagnik Kumar Nath · Electrical Engineer</title>
 <meta name="description" content="Sagnik Kumar Nath: Electrical Engineer (B.Tech 2027, IEM Kolkata) focused on power systems and solar PV. Open to Graduate Engineer Trainee roles.">
 <meta name="author" content="Sagnik Kumar Nath">
-<meta name="theme-color" content="#1F3A5F">
+<meta name="theme-color" content="#101d40">
 <meta property="og:title" content="Sagnik Kumar Nath · Electrical Engineer">
-<meta property="og:description" content="Electrical Engineer (B.Tech 2027) · Power Systems & Solar PV · Kolkata">
+<meta property="og:description" content="Electrical Engineer (B.Tech 2027) · Power Systems &amp; Solar PV · Kolkata">
 <meta property="og:url" content="https://sagniknath.in/">
 <meta property="og:type" content="profile">
-<meta property="og:image" content="https://sagniknath.in/sagnik.jpg">
+<meta property="og:image" content="https://sagniknath.in/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://sagniknath.in/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F3A5F'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='%23ffffff'%3ESN%3C/text%3E%3Ccircle cx='50' cy='14' r='5' fill='%23E8950C'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23122450'/%3E%3Ccircle cx='32' cy='38' r='15' fill='%23ffb45e'/%3E%3Cpath d='M0 40h64v10a14 14 0 0 1-14 14H14A14 14 0 0 1 0 50z' fill='%230a1533'/%3E%3Cpath d='M10 47h44M4 55h56' stroke='%23ffb45e' stroke-width='2.5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&amp;display=swap">
+<link rel="preload" href="app_bg.wasm" as="fetch" type="application/wasm" crossorigin>
 <style>
-:root{
-  --bg:#ffffff; --bg2:#f5f7fa; --ink:#14202f; --muted:#556275; --line:#e2e7ee;
-  --navy:#1F3A5F; --navy-ink:#ffffff; --amber:#c97a00; --chip:#eef2f7;
-  --link:#1F3A5F;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0d1520; --bg2:#121c2a; --ink:#e8edf4; --muted:#9aa8ba; --line:#223047;
-    --navy:#8fb3e0; --navy-ink:#0d1520; --amber:#f2a93b; --chip:#18253a; --link:#9cc0ec;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0d1520; --bg2:#121c2a; --ink:#e8edf4; --muted:#9aa8ba; --line:#223047;
-  --navy:#8fb3e0; --navy-ink:#0d1520; --amber:#f2a93b; --chip:#18253a; --link:#9cc0ec;
-}
+:root{--sun:#ffb45e;--ink:#fff;--soft:rgba(255,255,255,.92);--line:rgba(255,255,255,.2);--night:#0b1430;--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
-a{color:var(--link)}
-.mono{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace;font-weight:500;letter-spacing:.02em}
-.wrap{max-width:920px;margin:0 auto;padding:0 16px}
+html{scroll-behavior:smooth;background:var(--night);color-scheme:dark;-webkit-text-size-adjust:100%}
+body{color:var(--ink);font:400 1.0625rem/1.6 "Mona Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/* what remains if the scene cannot be drawn */
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(#0d1c44,#1c2c5c 55%,#5a3c52 88%,#7d4a44)}
+#scene{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;z-index:-1;opacity:0;transition:opacity .9s}
+#scene.on{opacity:1}
+a{color:inherit;text-decoration-color:var(--sun);text-decoration-thickness:1.5px;text-underline-offset:.28em}
+a:hover{color:var(--sun)}
+ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--sun);outline-offset:4px;border-radius:4px}
+::selection{background:var(--sun);color:var(--night)}
+.wrap{width:100%;max-width:1360px;margin:0 auto;padding:0 clamp(20px,5vw,72px)}
+.skip{position:fixed;left:16px;top:-60px;z-index:9;background:#fff;color:var(--night);padding:10px 16px;border-radius:8px}
+.skip:focus{top:16px}
+h1,h2,h3{font-stretch:118%;font-weight:600;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(2.5rem,6.2vw,5.4rem);margin-bottom:clamp(36px,6vh,72px)}
+h3{font-size:clamp(1.5rem,2.5vw,2.2rem);line-height:1.12;letter-spacing:-.025em}
+.soft{color:var(--soft)}
 
-/* nav */
-nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:8px}
-.brand{font-weight:700;text-decoration:none;color:var(--ink);letter-spacing:-.01em;white-space:nowrap}
-.brand b{color:var(--amber)}
-.links{display:flex;gap:2px;align-items:center}
-.links a{text-decoration:none;color:var(--muted);font-weight:500;font-size:14px;padding:6px 9px;border-radius:7px}
-.links a:hover{color:var(--ink);background:var(--chip)}
-#theme{border:1px solid var(--line);background:var(--bg);color:var(--ink);width:34px;height:34px;border-radius:8px;cursor:pointer;display:grid;place-items:center;margin-left:4px;flex:none}
-#theme svg{width:16px;height:16px}
+/* top */
+.top{position:absolute;inset:0 0 auto;z-index:3}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:26px}
+.top a{text-decoration:none;font-weight:500;font-size:1rem;padding:8px 0}
+.top nav{display:flex;gap:clamp(18px,2.4vw,34px)}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(96px,15vh,170px) 0 clamp(28px,5vh,52px);position:relative}
+h1{font-size:clamp(3.35rem,11.6vw,11rem);font-weight:640;line-height:.88;letter-spacing:-.05em;margin-left:-.045em}
+h1 span{display:block;animation:open 2.2s var(--ease) both}
+h1 span+span{animation-delay:.12s}
+@keyframes open{from{opacity:0;font-stretch:75%;font-weight:260;letter-spacing:.01em}}
+.hero .role{font-size:clamp(1.15rem,1.9vw,1.6rem);font-weight:500;line-height:1.35;letter-spacing:-.012em;margin-top:clamp(20px,3.4vh,36px)}
+.foot{display:flex;justify-content:space-between;align-items:end;gap:28px 60px;flex-wrap:wrap}
+.hero .soft,.hero a:not(.btn){text-shadow:0 1px 14px rgba(6,12,32,.6)}
+.foot p{text-wrap:pretty;max-width:33em;text-shadow:0 1px 18px rgba(6,12,32,.75)}
+.role,.role+.acts,.foot{animation:arrive 1.6s .7s var(--ease) both}
+.foot{animation-delay:1s}
+@keyframes arrive{from{opacity:0;transform:translateY(18px)}}
+.acts{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:30px}
+.acts a{font-weight:500;padding:8px 0}
+.btn,.acts a.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:26px;border:0;background:var(--sun);color:#141a30;font:600 1.0625rem/1 "Mona Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.btn:hover{color:#141a30;transform:translateY(-2px);box-shadow:0 10px 40px -8px var(--sun)}
+.btn:active{transform:none}
 
-/* hero */
-.hero{padding:64px 0 52px}
-.hero-grid{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
-.eyebrow{font-size:12.5px;color:var(--amber);text-transform:uppercase}
-h1{font-size:clamp(34px,6vw,52px);line-height:1.1;letter-spacing:-.025em;font-weight:700;margin:10px 0 12px;color:var(--ink)}
-.tagline{font-size:15px;color:var(--navy);font-weight:600;margin-bottom:14px}
-.lead{font-size:clamp(16.5px,2.2vw,19px);color:var(--muted);max-width:600px}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:10px 16px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
-.btn:hover{border-color:var(--muted)}
-.btn.primary{background:var(--navy);color:var(--navy-ink);border-color:var(--navy)}
-.btn svg{width:17px;height:17px;flex:none}
-.avatar{width:168px;height:168px;border-radius:24px;background:var(--navy);display:grid;place-items:center;position:relative;overflow:hidden}
-.avatar span{font-size:58px;font-weight:700;color:var(--navy-ink);letter-spacing:-.03em}
-
-.avatar picture,.avatar img{display:block;width:100%;height:100%;object-fit:cover}
-.status{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:14px;color:var(--muted)}
-.status i{width:8px;height:8px;border-radius:50%;background:#1f9d6b;display:block;box-shadow:0 0 0 4px color-mix(in srgb,#1f9d6b 20%,transparent)}
+/* the day, as a way around the page */
+.arc{position:fixed;right:clamp(12px,1.6vw,24px);bottom:18px;width:236px;padding:14px 16px 11px;border-radius:18px;background:rgba(9,16,42,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);z-index:4;font-size:.8125rem;line-height:1.35;font-variant-numeric:tabular-nums}
+.arc .sky{position:relative}
+.arc svg{display:block;width:100%;overflow:visible}
+.arc a{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%}
+.arc a::before{content:"";position:absolute;inset:10px;border-radius:50%;background:#fff;transition:inset .4s var(--ease)}
+.arc a:hover::before,.arc a[aria-current]::before{inset:8.5px}
+.arc a span{position:absolute;right:50%;bottom:26px;transform:translateX(50%);white-space:nowrap;padding:4px 9px;border-radius:7px;background:rgba(8,14,34,.92);color:#fff;opacity:0;pointer-events:none;transition:opacity .2s}
+.arc a:hover span,.arc a:focus-visible span{opacity:1}
+.arc a:last-of-type span{right:0;transform:none}
+.arc p{margin-top:8px;display:flex;justify-content:space-between;gap:10px;font-weight:500;text-shadow:0 0 12px rgba(6,12,32,.9)}
 
 /* sections */
-section{padding:48px 0;border-top:1px solid var(--line)}
-section.alt{background:var(--bg2)}
-h2{font-size:12.5px;text-transform:uppercase;color:var(--amber);margin-bottom:20px}
-h2.mono{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace}
-.about p{font-size:17px;max-width:700px}
-.about ul{list-style:none;margin-top:16px;display:grid;gap:8px;max-width:700px}
-.about li{padding-left:22px;position:relative}
-.about li::before{content:"";position:absolute;left:3px;top:.68em;width:8px;height:2px;background:var(--amber)}
+section{padding:clamp(110px,19vh,200px) 0}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) clamp(180px,21vw,290px);gap:clamp(36px,6vw,100px);align-items:end}
+.about .say{font-size:clamp(1.65rem,3.5vw,3.1rem);line-height:1.2;letter-spacing:-.028em;font-weight:500;font-stretch:108%;text-wrap:pretty}
+.about img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+.say{view-timeline:--say block}
+.say i{animation:light linear both;animation-timeline:--say;animation-range:cover calc(20% + var(--i)*28%) cover calc(26% + var(--i)*28%)}
+@keyframes light{from{opacity:.38}}
+}}
+.say i{font-style:normal}
+.job{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:18px clamp(32px,5vw,88px);padding:clamp(28px,4.4vh,46px) 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job p{margin-top:12px}
+.job li+li{margin-top:14px}
+.job ul{font-size:1.125rem}
 
-/* timeline */
-.row{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
-.row:first-of-type{padding-top:0}
-.row:last-child{border-bottom:0;padding-bottom:0}
-.when{color:var(--muted);font-size:13px;padding-top:3px}
-.row h3{font-size:17.5px;letter-spacing:-.01em;font-weight:600}
-.org{color:var(--navy);font-weight:500;font-size:15px}
-.pts{list-style:none;margin-top:8px;display:grid;gap:5px}
-.pts li{padding-left:18px;position:relative;font-size:15px;color:var(--ink)}
-.pts li::before{content:"";position:absolute;left:2px;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--muted)}
+/* projects */
+.work{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(36px,5vw,88px);align-items:center}
+.more{margin-top:clamp(110px,18vh,190px)}
+.more .job p{margin:0;font-size:1.125rem}
+.more .acts{margin-top:14px}
+.others{margin-top:clamp(28px,4.4vh,46px)}
+.work+.work{margin-top:clamp(110px,18vh,190px)}
+.work .kind{margin-bottom:14px;color:var(--sun);font-weight:500}
+.work h3{font-size:clamp(1.8rem,3.2vw,2.9rem);line-height:1.05;margin-bottom:20px}
+.work li{padding-left:22px;position:relative;margin-top:12px}
+.work li::before{content:"";position:absolute;left:0;top:.8em;width:11px;height:2px;background:var(--sun)}
+.first{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.shot{display:block;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 40px 120px -30px rgba(0,4,20,.8)}
+.shot img{display:block;width:100%;height:auto;transition:transform 1.4s var(--ease)}
+.shot:hover img{transform:scale(1.025)}
+.fig{background:rgba(7,13,34,.62);border-radius:22px;padding:clamp(18px,2.2vw,30px)}
+.nums{display:flex;flex-wrap:wrap;gap:8px 34px;font-variant-numeric:tabular-nums;margin-bottom:12px}
+.nums div{min-width:5.2em}
+.nums dt{font-size:.875rem;color:var(--soft)}
+.nums dd{font-size:clamp(1.25rem,1.9vw,1.6rem);font-weight:600;font-stretch:110%;letter-spacing:-.02em;line-height:1.25}
+.fig canvas{display:block;width:100%}
+.fig figcaption{font-size:.875rem;line-height:1.5;color:var(--soft);margin-top:14px}
+.drag{position:relative}
+#rooftop{height:clamp(250px,25vw,350px)}
+#road{height:clamp(330px,29vw,400px)}
+input[type=range]{-webkit-appearance:none;appearance:none;background:none;cursor:grab;touch-action:pan-y}
+input[type=range]:active{cursor:grabbing}
+.drag input{position:absolute;inset:0;width:100%;height:100%;border-radius:10px}
+.drag input::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:350px;background:none}
+.drag input::-moz-range-thumb{width:32px;height:350px;background:none;border:0}
+.drive{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:18px}
+.drive label{flex:1 1 220px;font-size:.9375rem;font-weight:500}
+.drive input{display:block;width:100%;height:36px}
+.drive input::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:rgba(255,255,255,.35)}
+.drive input::-moz-range-track{height:4px;border-radius:2px;background:rgba(255,255,255,.35)}
+.drive input::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-10px;border-radius:50%;background:#fff}
+.drive input::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:50%;background:#fff}
+.others{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(36px,5vw,88px)}
+.others h3{margin-bottom:10px}
 
-/* cards */
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
-.card.wide{grid-column:1/-1}
-.card .kicker{font-size:12px;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
-.card h3{font-size:19px;letter-spacing:-.015em;line-height:1.3;margin-bottom:8px;font-weight:600}
-.card p{font-size:15px;margin-bottom:10px}
-.card .pts{margin:0 0 14px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
-.chip{font-size:12.5px;font-weight:500;background:var(--chip);color:var(--muted);padding:3px 9px;border-radius:6px}
-.card .cta{margin-top:14px}
-.card .btn{font-size:14px;padding:8px 14px;min-height:40px}
-.badge{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:5px;border:1px solid var(--amber);color:var(--amber);margin-left:6px;vertical-align:2px;text-transform:uppercase}
+/* skills: three feeders on a busbar */
+.bus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative}
+.bus::before{content:"";grid-column:1/-1;height:5px;border-radius:3px;background:var(--sun);transform-origin:0 50%}
+.feeder{padding:0 clamp(14px,2.4vw,40px) 0 0;position:relative}
+.feeder svg{display:block;width:64px;height:150px;overflow:visible;color:var(--sun);margin-bottom:22px}
+.feeder .arm{transform-box:view-box;transform-origin:32px 84px}
+.feeder h3{margin-bottom:18px}
+.feeder li{font-size:1.125rem;margin-top:9px}
+.live .bus::before{transform:scaleX(0);transition:transform 1.5s var(--ease)}
+.live .bus.in::before{transform:none}
+.live .feeder .arm{transform:rotate(-34deg);transition:transform .45s cubic-bezier(.5,0,.3,1.5) calc(.75s + var(--n)*.28s)}
+.live .bus.in .arm{transform:none}
+.live .feeder .down{stroke-dasharray:90;stroke-dashoffset:90;transition:stroke-dashoffset .6s ease-out calc(1.1s + var(--n)*.28s)}
+.live .bus.in .down{stroke-dashoffset:0}
+.live .feeder :is(h3,ul){opacity:.35;transition:opacity 1s calc(1.45s + var(--n)*.28s)}
+.live .bus.in :is(h3,ul){opacity:1}
 
-/* skills */
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.skills h3{font-size:15.5px;margin-bottom:10px;font-weight:600}
-.skills ul{list-style:none;display:grid;gap:6px}
-.skills li{font-size:15px;padding-left:16px;position:relative}
-.skills li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:2px;background:var(--amber)}
-
-/* certs */
-.certs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.cert{display:flex;flex-direction:column;gap:2px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 15px}
-.cert b{font-weight:600;font-size:15px;line-height:1.35}
-.cert span{color:var(--muted);font-size:13px}
+/* certificates and activities */
+.rows li{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:4px 32px;align-items:baseline;padding:17px 0;border-top:1px solid var(--line)}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows b{font-weight:550;font-size:clamp(1.125rem,1.7vw,1.4rem);line-height:1.3;letter-spacing:-.015em}
+.rows .when{grid-template-columns:8.5rem minmax(0,1fr) minmax(0,1fr)}
+.rows .when>span:first-child{color:var(--sun);font-weight:500}
 
 /* contact */
-.contact{background:var(--navy);color:var(--navy-ink);border-radius:18px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.contact h3{font-size:clamp(23px,3.5vw,30px);letter-spacing:-.02em;line-height:1.25;max-width:440px;font-weight:600}
-.contact p{opacity:.8;margin-top:8px;font-size:15px}
-.contact .btn{background:var(--navy-ink);color:var(--navy);border-color:var(--navy-ink)}
-.contact .btn.ghost{background:transparent;color:var(--navy-ink);border-color:color-mix(in srgb,var(--navy-ink) 40%,transparent)}
-footer{padding:26px 0 36px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.last{min-height:100vh;min-height:100svh;padding-bottom:36px;display:flex;flex-direction:column;justify-content:space-between;gap:80px}
+.last h2{max-width:11em;margin-bottom:26px}
+.last p{text-wrap:balance;font-size:clamp(1.1rem,1.6vw,1.3rem);max-width:28em}
+.mail{display:inline-block;margin-top:34px;font-size:clamp(1.18rem,3.1vw,2.6rem);font-weight:550;letter-spacing:-.025em;font-stretch:108%;text-decoration-thickness:2px}
+footer{display:flex;flex-wrap:wrap;gap:8px 30px;font-size:.9375rem;color:var(--soft)}
+.pause{height:85vh}.pause.short{height:40vh}
 
-@media (max-width:760px){
-  .links a.hide-sm{display:none}
-  .hero{padding:40px 0 40px}
-  .hero-grid{grid-template-columns:1fr}
-  .avatar{width:84px;height:84px;border-radius:16px;order:-1}
-  .avatar span{font-size:30px}
-  .cards,.certs,.skills{grid-template-columns:1fr}
-  .row{grid-template-columns:1fr;gap:2px}
-  .contact{padding:26px}
-  .card{padding:18px}
-  .cta .btn{flex:1 1 auto;justify-content:center}
+.live .rise{opacity:0;transform:translateY(34px);transition:opacity 1.1s var(--ease),transform 1.3s var(--ease)}
+.live .rise.in{opacity:1;transform:none}
+
+@media (max-width:1020px){.arc{display:none}}
+@media (max-width:860px){
+.top nav a:nth-child(1),.top nav a:nth-child(3){display:none}
+.about .wrap,.job,.work,.others{grid-template-columns:minmax(0,1fr)}
+.about .wrap{gap:44px}
+.about picture{width:150px;order:-1}
+.shot,.fig{border-radius:16px}
+.shot{aspect-ratio:4/3}.shot img{height:100%;object-fit:cover;object-position:0 50%}
+.bus{grid-template-columns:minmax(0,1fr)}
+.bus::before{display:none}
+.feeder{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:18px;padding:0 0 44px}
+.feeder svg{grid-row:1/3;margin:0}
+.rows li,.rows .when{grid-template-columns:minmax(0,1fr)}
+.pause{height:55vh}.pause.short{height:25vh}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{#scene,.arc,.pause,.fig{display:none}body{color:#000}}
 </style>
+<script type="module">import start from "./app.js"; start({module_or_path:"app_bg.wasm"});</script>
 </head>
 <body>
+<a class="skip" href="#about">Skip to content</a>
+<canvas id="scene" aria-hidden="true"></canvas>
 
-<nav aria-label="Main">
-  <div class="wrap">
-    <a class="brand" href="#top">Sagnik Kumar Nath<b>.</b></a>
-    <div class="links">
-      <a class="hide-sm" href="#experience">Experience</a>
-      <a class="hide-sm" href="#projects">Projects</a>
-      <a class="hide-sm" href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-      <button id="theme" type="button" aria-label="Switch between light and dark theme">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-      </button>
-    </div>
-  </div>
+<header class="top"><div class="wrap">
+<a href="#top">Sagnik Kumar Nath</a>
+<nav aria-label="Main"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<nav class="arc" aria-label="Through the day">
+<div class="sky"><svg viewBox="0 0 240 80" fill="none" aria-hidden="true"><path d="M0 56H240" stroke="#fff" stroke-opacity=".4"/><path id="arc-path" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/><g id="arc-sun"><circle r="13" fill="var(--sun)" opacity=".28"/><circle r="6.5" fill="var(--sun)"/></g></svg>
+<a href="#top"><span>Start</span></a><a href="#about"><span>About</span></a><a href="#experience"><span>Experience</span></a><a href="#projects"><span>Projects</span></a><a href="#skills"><span>Skills</span></a><a href="#certifications"><span>Certifications</span></a><a href="#activities"><span>Activities</span></a><a href="#contact"><span>Contact</span></a></div>
+<p aria-hidden="true"><span id="arc-name">Start</span><span><span id="arc-time"></span>, <span id="arc-light"></span></span></p>
 </nav>
 
-<main id="top">
-  <header class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow mono">Portfolio</div>
-        <h1>Sagnik Kumar Nath</h1>
-        <div class="tagline">Electrical Engineer (B.Tech 2027) · Power Systems &amp; Solar PV · Kolkata</div>
-        <p class="lead">Final-year EE student building toward a career in solar and power systems, from module plants and grid-connected PV to electrical design.</p>
-        <div class="cta">
-          <a class="btn primary" href="Sagnik_Kumar_Nath_CV.pdf" download>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download CV (PDF)</a>
-          <a class="btn" href="https://www.linkedin.com/in/sagnikkumarnath/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4V9.5z"/></svg>LinkedIn</a>
-          <a class="btn" href="mailto:sagniknath422004@gmail.com">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
-          <a class="btn" href="https://github.com/sagnikvolt" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
-        </div>
-        <div class="status"><i aria-hidden="true"></i>Open to Graduate Engineer Trainee roles in solar, renewables and power systems</div>
-      </div>
-      <div class="avatar"><picture><source srcset="sagnik.webp" type="image/webp"><img src="sagnik.jpg" width="168" height="168" alt="Portrait of Sagnik Kumar Nath" fetchpriority="high"></picture></div>
-    </div>
-  </header>
+<main>
+<div class="hero" id="top" data-name="Start" data-day="0.034 0.46 6 0.28 0">
+<div class="wrap">
+<h1><span>Sagnik</span> <span>Kumar Nath</span></h1>
+<p class="role">Electrical Engineer (B.Tech 2027)<br>Power systems &amp; solar PV, Kolkata</p>
+<div class="acts"><a class="btn" href="Sagnik_Kumar_Nath_CV.pdf" download>Download CV</a><a href="https://www.linkedin.com/in/sagnikkumarnath/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/sagnikvolt" target="_blank" rel="noopener">GitHub</a></div>
+</div>
+<div class="wrap foot"><p>Open to Graduate Engineer Trainee roles in solar, renewables and power systems.<br>Scroll, and the sun over Kolkata moves with you.</p></div>
+</div>
 
-  <section class="about alt" id="about">
-    <div class="wrap">
-      <h2 class="mono">About</h2>
-      <p>Final-year B.Tech Electrical Engineering student at the Institute of Engineering &amp; Management (IEM), Kolkata. CGPA 8.76, graduating in 2027.</p>
-      <ul>
-        <li>Electrical testing and calibration in NABL-accredited Government of India labs at National Test House.</li>
-        <li>Safety and regulatory documentation as an industrial trainee at ONGC.</li>
-        <li>Built SunSense, a rooftop solar sizing and payback tool for Indian homes, deployed on AWS.</li>
-      </ul>
-    </div>
-  </section>
+<div class="pause"></div>
 
-  <section id="experience">
-    <div class="wrap">
-      <h2 class="mono">Experience</h2>
-      <div class="row">
-        <div class="when mono">Sep 2026</div>
-        <div>
-          <h3>Engineering Intern, Electrical Laboratory</h3>
-          <div class="org">National Test House (ER), Govt. of India · Kolkata</div>
-          <ul class="pts">
-            <li>Rotated through NABL-accredited Electro-Technical Calibration, Thermal Calibration and Electrical Testing labs.</li>
-            <li>Observed test and calibration procedures for electrical instruments against national standards, including EV and battery-cell testing at the Alipore facility.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="row">
-        <div class="when mono">May – Jun 2026</div>
-        <div>
-          <h3>Industrial Trainee</h3>
-          <div class="org">ONGC, MBA Basin · Kolkata</div>
-          <ul class="pts">
-            <li>Reviewed DGMS and OISD safety and regulatory documentation and flagged citation inconsistencies.</li>
-            <li>Prepared compliance reports with cross-functional engineering teams.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="about" id="about" data-name="About" data-day="0.17 0.72 15 0.9 0"><div class="wrap">
+<p class="say"><i style="--i:0.00">I’m</i> <i style="--i:0.02">a</i> <i style="--i:0.05">final-year</i> <i style="--i:0.07">B.Tech</i> <i style="--i:0.09">Electrical</i> <i style="--i:0.12">Engineering</i> <i style="--i:0.14">student</i> <i style="--i:0.16">at</i> <i style="--i:0.19">the</i> <i style="--i:0.21">Institute</i> <i style="--i:0.23">of</i> <i style="--i:0.26">Engineering</i> <i style="--i:0.28">&amp;</i> <i style="--i:0.30">Management</i> <i style="--i:0.33">(IEM),</i> <i style="--i:0.35">Kolkata,</i> <i style="--i:0.37">with</i> <i style="--i:0.40">a</i> <i style="--i:0.42">CGPA</i> <i style="--i:0.44">of</i> <i style="--i:0.47">8.76,</i> <i style="--i:0.49">graduating</i> <i style="--i:0.51">in</i> <i style="--i:0.53">2027.</i> <i style="--i:0.56">I’m</i> <i style="--i:0.58">building</i> <i style="--i:0.60">toward</i> <i style="--i:0.63">a</i> <i style="--i:0.65">career</i> <i style="--i:0.67">in</i> <i style="--i:0.70">solar</i> <i style="--i:0.72">and</i> <i style="--i:0.74">power</i> <i style="--i:0.77">systems,</i> <i style="--i:0.79">from</i> <i style="--i:0.81">module</i> <i style="--i:0.84">plants</i> <i style="--i:0.86">and</i> <i style="--i:0.88">grid-connected</i> <i style="--i:0.91">PV</i> <i style="--i:0.93">to</i> <i style="--i:0.95">electrical</i> <i style="--i:0.98">design.</i></p>
+<picture class="rise"><source srcset="sagnik.webp" type="image/webp"><img src="sagnik.jpg" width="336" height="336" alt="Portrait of Sagnik Kumar Nath"></picture>
+</div></section>
 
-  <section id="projects" class="alt">
-    <div class="wrap">
-      <h2 class="mono">Projects</h2>
-      <div class="cards">
-        <article class="card wide">
-          <div class="kicker mono">WeMakeDevs × AWS Environmental Hacks · Oct 2026</div>
-          <h3>SunSense: rooftop solar sizing and payback calculator</h3>
-          <p>Enter a location, monthly units or bill, and roof area. SunSense returns the system size in kW, yearly generation, cost before and after the PM Surya Ghar subsidy, savings, payback and CO₂ saved, for any home in India.</p>
-          <ul class="pts">
-            <li>Roof-specific simulation using PVGIS and NASA POWER solar data; results cross-checked against the official PVGIS tool.</li>
-            <li>State electricity tariffs from official board orders, plus a 25-year grid-versus-solar comparison.</li>
-            <li>Serverless backend on AWS Lambda, API Gateway and S3. Led a 4-person team; built the app and AWS backend.</li>
-          </ul>
-          <div class="chips"><span class="chip">PVGIS</span><span class="chip">NASA POWER</span><span class="chip">Python</span><span class="chip">AWS</span><span class="chip">PM Surya Ghar</span></div>
-          <div class="cta">
-            <a class="btn primary" href="https://sunsense.sagniknath.in/" target="_blank" rel="noopener">Live app ↗</a>
-            <a class="btn" href="https://github.com/sagnikvolt/SunSense" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </article>
+<section id="experience" data-name="Experience" data-day="0.27 0.8 15 0.92 0"><div class="wrap">
+<h2 class="rise">Experience</h2>
+<article class="job rise"><div><h3>Engineering Intern, Electrical Laboratory</h3><p>National Test House (ER), Govt. of India, Kolkata<br><span class="soft">Sep 2026</span></p></div><ul><li>Rotated through NABL-accredited Electro-Technical Calibration, Thermal Calibration and Electrical Testing labs.</li><li>Observed test and calibration procedures for electrical instruments against national standards, including EV and battery-cell testing at the Alipore facility.</li></ul></article><article class="job rise"><div><h3>Industrial Trainee</h3><p>ONGC, MBA Basin, Kolkata<br><span class="soft">May to Jun 2026</span></p></div><ul><li>Reviewed DGMS and OISD safety and regulatory documentation and flagged citation inconsistencies.</li><li>Prepared compliance reports with cross-functional engineering teams.</li></ul></article>
+</div></section>
 
-        <article class="card">
-          <div class="kicker mono">Solar PV design</div>
-          <h3>Rooftop Solar PV System Design: 2.75 kWp, grid-connected</h3>
-          <p>System sizing with a yield of about 3,900 kWh per year (PVGIS), plus shading, irradiation and payback analysis.</p>
-          <div class="chips"><span class="chip">PV sizing</span><span class="chip">PVGIS</span><span class="chip">Payback analysis</span></div>
-        </article>
+<section id="projects" data-name="Projects" data-day="0.38 0.7 17 0.95 0"><div class="wrap">
+<h2 class="rise">Projects</h2>
 
-        <article class="card">
-          <div class="kicker mono">Control systems · Research</div>
-          <h3>Battery-Constrained MPC for Adaptive Cruise Control in EVs <span class="badge mono">In prep</span></h3>
-          <p>Model Predictive Control with battery-degradation constraints and Kalman-filter state estimation in MATLAB, with a web-based simulation platform. Paper in preparation.</p>
-          <div class="chips"><span class="chip">MATLAB</span><span class="chip">MPC</span><span class="chip">Kalman filter</span><span class="chip">EV</span></div>
-        </article>
+<article class="work first">
+<a class="shot rise" href="https://sunsense.sagniknath.in/" target="_blank" rel="noopener"><img src="sunsense.webp" width="812" height="457" loading="lazy" alt="SunSense: a search box for any address in India beside a 3D globe"></a>
+<div class="rise">
+<p class="kind">WeMakeDevs × AWS Environmental Hacks, Oct 2026</p>
+<h3>SunSense: rooftop solar sizing and payback calculator</h3>
+<p>Enter a location, monthly units or bill, and roof area. SunSense returns the system size in kW, yearly generation, cost before and after the PM Surya Ghar subsidy, savings, payback and CO₂ saved, for any home in India.</p>
+<ul>
+<li>Roof-specific simulation using PVGIS and NASA POWER solar data; results cross-checked against the official PVGIS tool.</li>
+<li>State electricity tariffs from official board orders, plus a 25-year grid-versus-solar comparison.</li>
+<li>Serverless backend on AWS Lambda, API Gateway and S3, in Python. Led a 4-person team; built the app and AWS backend.</li>
+</ul>
+<div class="acts"><a class="btn" href="https://sunsense.sagniknath.in/" target="_blank" rel="noopener">Open SunSense</a><a href="https://github.com/sagnikvolt/SunSense" target="_blank" rel="noopener">See the code</a></div>
+</div>
+</article>
 
-        <article class="card wide">
-          <div class="kicker mono">Other builds</div>
-          <ul class="pts">
-            <li><b>Real-time anaesthesia monitoring system:</b> sensor-based vital-sign monitoring with alerts.</li>
-            <li><b>Wi-Fi controlled mecanum-wheel robot.</b></li>
-          </ul>
-          <div class="chips"><span class="chip">Sensors</span><span class="chip">Embedded</span><span class="chip">Robotics</span></div>
-        </article>
-      </div>
-    </div>
-  </section>
+<article class="work">
+<div class="rise">
+<p class="kind">Solar PV design</p>
+<h3>Rooftop solar PV system: 2.75 kWp, grid-connected</h3>
+<p>System sizing with a yield of about 3,900 kWh per year (PVGIS), plus shading, irradiation and payback analysis.</p>
+</div>
+<figure class="fig rise">
+<dl class="nums"><div><dt>Time</dt><dd id="rooftop-time">12:00</dd></div><div><dt>Output</dt><dd id="rooftop-now">–</dd></div><div><dt>Energy so far</dt><dd id="rooftop-sum">–</dd></div></dl>
+<div class="drag"><canvas id="rooftop"></canvas><input id="hour" type="range" min="5" max="19" step="0.05" value="13.2" aria-label="Hour of the day"></div>
+<figcaption>Drag through today. A clear-sky estimate for 2.75 kWp in Kolkata, facing south at 28°, with 14% system losses, worked out in your browser.</figcaption>
+</figure>
+</article>
 
-  <section id="skills">
-    <div class="wrap">
-      <h2 class="mono">Skills</h2>
-      <div class="skills">
-        <div>
-          <h3>Power &amp; electrical</h3>
-          <ul>
-            <li>Power system fundamentals: per-unit, load flow, faults</li>
-            <li>Transformers, machines, motor control</li>
-            <li>Switchgear and protection: relays, CT/PT, breakers</li>
-            <li>Generation and distribution</li>
-            <li>Earthing</li>
-            <li>Electrical testing and calibration</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Solar &amp; renewables</h3>
-          <ul>
-            <li>PV system sizing, yield and payback (PVGIS)</li>
-            <li>Grid-connected rooftop systems</li>
-            <li>Net metering</li>
-            <li>PM Surya Ghar scheme</li>
-            <li>ALMM / DCR policy awareness</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Tools</h3>
-          <ul>
-            <li>MATLAB / Simulink</li>
-            <li>AutoCAD (basic 2D)</li>
-            <li>MS Excel, Word, PowerPoint</li>
-            <li>LaTeX (Overleaf)</li>
-            <li>Git</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+<article class="work">
+<div class="rise">
+<p class="kind">Control systems research, paper in preparation</p>
+<h3>Battery-constrained MPC for adaptive cruise control in EVs</h3>
+<p>Model Predictive Control with battery-degradation constraints and Kalman-filter state estimation in MATLAB, with a web-based simulation platform.</p>
+<div class="acts"><a class="btn" href="https://ev.sagniknath.in/" target="_blank" rel="noopener">Try the research demo</a><a href="https://github.com/sagnikvolt/ev-mpc-acc" target="_blank" rel="noopener">Code and data</a></div>
+</div>
+<figure class="fig rise">
+<dl class="nums"><div><dt>Lead car</dt><dd id="road-lead">–</dd></div><div><dt>This car</dt><dd id="road-own">–</dd></div><div><dt>Gap</dt><dd id="road-gap">–</dd></div><div><dt>Battery</dt><dd id="road-power">–</dd></div></dl>
+<canvas id="road" role="img" aria-label="An electric car following another car, with charts of their speeds and of the battery power"></canvas>
+<div class="drive"><label for="lead">Speed of the lead car<input id="lead" type="range" min="0" max="100" step="1" value="70"></label><button class="btn" id="brake" type="button">Brake hard</button></div>
+<figcaption>A small controller written for this page to show the idea. It is not the research model.</figcaption>
+</figure>
+</article>
 
-  <section id="certifications" class="alt">
-    <div class="wrap">
-      <h2 class="mono">Certifications</h2>
-      <div class="certs">
-        <div class="cert"><b>Basics of Electrical Protection System</b><span>L&amp;T EduTech · Coursera · Sep 2026</span></div>
-        <div class="cert"><b>Power Plant Electrical Systems &amp; Generator Fundamentals</b><span>L&amp;T EduTech · Coursera · Sep 2026</span></div>
-        <div class="cert"><b>Electrical Power Generation – An Industrial Outlook</b><span>L&amp;T EduTech · Coursera · Sep 2026</span></div>
-        <div class="cert"><b>Electrical Power Distribution</b><span>L&amp;T EduTech · Coursera · Sep 2026</span></div>
-        <div class="cert"><b>Motors and Motor Control Circuits</b><span>University of Colorado Boulder · Coursera</span></div>
-        <div class="cert"><b>Solar Energy Basics</b><span>SUNY · Coursera</span></div>
-        <div class="cert"><b>AutoCAD for Beginners</b><span>Coursera project</span></div>
-        <div class="cert"><b>CAEV Program</b><span>JSW MG Motor · Skill-Lync</span></div>
-        <div class="cert"><b>Solar Photovoltaic System Design</b><span>NPTEL · IIT Roorkee · exam Oct 2026</span></div>
-      </div>
-    </div>
-  </section>
+<div class="more"><article class="job rise"><h3>5 MWp solar power plant</h3><div><p>A student design study for Kolkata’s climate: 8,840 modules, string and row design, a PVsyst simulation with an independent cross-check, electrical design, drawings and a cost estimate. About 6,900 MWh a year at the 33 kV point.</p><div class="acts"><a href="https://github.com/sagnikvolt/solar-pv-plant-5mwp-wb" target="_blank" rel="noopener" aria-label="See the study: 5 MWp solar power plant">See the study</a></div></div></article><article class="job rise"><h3>307 kWp rooftop plant and RESCO model</h3><div><p>A design study on an assumed warehouse roof in Hooghly: layout, single-line diagram, PVsyst yield, West Bengal grid connection and a 25-year financial model with its own calculator.</p><div class="acts"><a href="https://rooftop.sagniknath.in" target="_blank" rel="noopener" aria-label="Open the report: 307 kWp rooftop plant and RESCO model">Open the report</a><a href="https://github.com/sagnikvolt/rooftop-ci-solar-resco" target="_blank" rel="noopener" aria-label="Code: 307 kWp rooftop plant and RESCO model">Code</a></div></div></article><article class="job rise"><h3>Physics-guided random forest for rooftop PV</h3><div><p>Paper with six co-authors, accepted at IEMRE 2027 and to appear in Springer LNEE. It estimates hourly PV output under monsoon conditions from open satellite data, by learning the performance factor that is usually held constant.</p><div class="acts"><a href="https://github.com/sagnikvolt/physics-guided-rf-rooftop-pv" target="_blank" rel="noopener" aria-label="Code and data: Physics-guided random forest for rooftop PV">Code and data</a></div></div></article><article class="job rise"><h3>SAGE, animated wallpapers for Windows</h3><div><p>Scenes drawn live by small GPU shaders behind the desktop icons, light on memory. Written in Rust and HLSL, free and open source.</p><div class="acts"><a href="https://sage.sagniknath.in" target="_blank" rel="noopener" aria-label="Get SAGE: SAGE, animated wallpapers for Windows">Get SAGE</a><a href="https://github.com/sagnikvolt/SAGE" target="_blank" rel="noopener" aria-label="Code: SAGE, animated wallpapers for Windows">Code</a></div></div></article></div>
 
-  <section id="activities">
-    <div class="wrap">
-      <h2 class="mono">Activities</h2>
-      <div class="row">
-        <div class="when mono">2027</div>
-        <div><h3>GATE, Electrical Engineering</h3><div class="org">Registered</div></div>
-      </div>
-      <div class="row">
-        <div class="when mono">Oct 2026</div>
-        <div><h3>Team lead, SunSense</h3><div class="org">WeMakeDevs × AWS Environmental Hacks · Waste &amp; Energy track</div></div>
-      </div>
-      <div class="row">
-        <div class="when mono">Aug 2026</div>
-        <div><h3>Co-organiser, Aarambh 2.0</h3><div class="org">IEEE Student Branch, IEM Kolkata · IEEE Student Member and IEEE IAS member</div></div>
-      </div>
-      <div class="row">
-        <div class="when mono">2025</div>
-        <div><h3>Participant, Bharatiya Antariksh Hackathon</h3><div class="org">ISRO</div></div>
-      </div>
-    </div>
-  </section>
+<div class="others">
+<article class="rise"><h3>Real-time anaesthesia monitoring system</h3><p>Sensor-based vital-sign monitoring with alerts.</p></article>
+<article class="rise"><h3>Wi-Fi controlled mecanum-wheel robot</h3><p>An embedded robotics build.</p></article>
+</div>
+</div></section>
 
-  <section id="contact">
-    <div class="wrap">
-      <div class="contact">
-        <div>
-          <h3>Hiring for solar, renewables or power roles?</h3>
-          <p>Based in Kolkata, West Bengal. Open to relocation for GET roles.</p>
-        </div>
-        <div class="cta" style="margin-top:0">
-          <a class="btn" href="mailto:sagniknath422004@gmail.com">sagniknath422004@gmail.com</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/sagnikkumarnath/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        </div>
-      </div>
-      <footer>
-        <span>© 2026 Sagnik Kumar Nath</span>
-        <span class="mono">sagniknath.in</span>
-      </footer>
-    </div>
-  </section>
+<section id="skills" data-name="Skills" data-day="0.68 0.8 15 0.92 0"><div class="wrap">
+<h2 class="rise">Skills</h2>
+<div class="bus"><div class="feeder" style="--n:0"><svg viewBox="0 0 64 150" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M32 0V42"/><path d="M27 37l10 10M37 37l-10 10"/><path class="arm" d="M32 84V46"/><circle cx="32" cy="84" r="3.5" fill="currentColor"/><path class="down" d="M32 84V144M24 136l8 9 8-9"/></svg><h3>Power &amp; electrical</h3><ul><li>Power system fundamentals: per-unit, load flow, faults</li><li>Transformers, machines, motor control</li><li>Switchgear and protection: relays, CT/PT, breakers</li><li>Generation and distribution</li><li>Earthing</li><li>Electrical testing and calibration</li></ul></div><div class="feeder" style="--n:1"><svg viewBox="0 0 64 150" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M32 0V42"/><path d="M27 37l10 10M37 37l-10 10"/><path class="arm" d="M32 84V46"/><circle cx="32" cy="84" r="3.5" fill="currentColor"/><path class="down" d="M32 84V144M24 136l8 9 8-9"/></svg><h3>Solar &amp; renewables</h3><ul><li>PV system sizing, yield and payback (PVGIS)</li><li>Grid-connected rooftop systems</li><li>Net metering</li><li>PM Surya Ghar scheme</li><li>ALMM / DCR policy awareness</li></ul></div><div class="feeder" style="--n:2"><svg viewBox="0 0 64 150" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M32 0V42"/><path d="M27 37l10 10M37 37l-10 10"/><path class="arm" d="M32 84V46"/><circle cx="32" cy="84" r="3.5" fill="currentColor"/><path class="down" d="M32 84V144M24 136l8 9 8-9"/></svg><h3>Tools</h3><ul><li>MATLAB / Simulink</li><li>AutoCAD (basic 2D)</li><li>MS Excel, Word, PowerPoint</li><li>LaTeX (Overleaf)</li><li>Git</li></ul></div></div>
+</div></section>
+
+<section id="certifications" data-name="Certifications" data-day="0.8 0.9 13 1 0"><div class="wrap">
+<h2 class="rise">Certifications</h2>
+<ul class="rows"><li class="rise"><b>Basics of Electrical Protection System</b><span class="soft">L&amp;T EduTech, Coursera, Sep 2026</span></li><li class="rise"><b>Power Plant Electrical Systems &amp; Generator Fundamentals</b><span class="soft">L&amp;T EduTech, Coursera, Sep 2026</span></li><li class="rise"><b>Electrical Power Generation – An Industrial Outlook</b><span class="soft">L&amp;T EduTech, Coursera, Sep 2026</span></li><li class="rise"><b>Electrical Power Distribution</b><span class="soft">L&amp;T EduTech, Coursera, Sep 2026</span></li><li class="rise"><b>Motors and Motor Control Circuits</b><span class="soft">University of Colorado Boulder, Coursera</span></li><li class="rise"><b>Solar Energy Basics</b><span class="soft">SUNY, Coursera</span></li><li class="rise"><b>AutoCAD for Beginners</b><span class="soft">Coursera project</span></li><li class="rise"><b>CAEV Program</b><span class="soft">JSW MG Motor, Skill-Lync</span></li><li class="rise"><b>Solar Photovoltaic System Design</b><span class="soft">NPTEL, IIT Roorkee, exam Oct 2026</span></li></ul>
+</div></section>
+
+<section id="activities" data-name="Activities" data-day="0.9 0.93 11 1 0"><div class="wrap">
+<h2 class="rise">Activities</h2>
+<ul class="rows"><li class="when rise"><span>2027</span><b>GATE, Electrical Engineering</b><span class="soft">Registered</span></li><li class="when rise"><span>Oct 2026</span><b>Team lead, SunSense</b><span class="soft">WeMakeDevs × AWS Environmental Hacks, Waste &amp; Energy track</span></li><li class="when rise"><span>Aug 2026</span><b>Co-organiser, Aarambh 2.0</b><span class="soft">IEEE Student Branch, IEM Kolkata. IEEE Student Member and IEEE IAS member</span></li><li class="when rise"><span>2025</span><b>Participant, Bharatiya Antariksh Hackathon</b><span class="soft">ISRO</span></li></ul>
+</div></section>
+
+<div class="pause" data-day="0.93 0.3 5.5 0 0"></div>
+<div class="pause short" data-day="0.985 0.25 5 0 0.35"></div>
+
+<section class="last" id="contact" data-name="Contact" data-day="1.14 0.1 9 0.12 1"><div class="wrap">
+<h2 class="rise">Hiring for solar, renewables or power roles?</h2>
+<p class="rise">Based in Kolkata, West Bengal. Open to relocation for GET roles.</p>
+<a class="mail rise" href="https://www.linkedin.com/in/sagnikkumarnath/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+<div class="acts rise"><a class="btn" href="Sagnik_Kumar_Nath_CV.pdf" download>Download CV</a><a href="https://www.linkedin.com/in/sagnikkumarnath/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/sagnikvolt" target="_blank" rel="noopener">GitHub</a></div>
+</div>
+<footer class="wrap"><span>© 2026 Sagnik Kumar Nath</span><span>Built in Rust. The sun is where it really is over Kolkata today.</span></footer></section>
 </main>
-
-<script>
-(function(){
-  var root=document.documentElement, btn=document.getElementById('theme'), saved=null;
-  try{saved=localStorage.getItem('theme')}catch(e){}
-  if(saved==='light'||saved==='dark') root.setAttribute('data-theme',saved);
-  btn.addEventListener('click',function(){
-    var cur=root.getAttribute('data-theme');
-    var dark=cur?cur==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-    var next=dark?'light':'dark';
-    root.setAttribute('data-theme',next);
-    try{localStorage.setItem('theme',next)}catch(e){}
-  });
-})();
-</script>
 </body>
 </html>

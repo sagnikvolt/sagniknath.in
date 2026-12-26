@@ -1,0 +1,8 @@
+[package]
+name = "page"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# the same version as wasm-bindgen in ../app
+wasm-bindgen-cli-support = "=0.2.131"
